@@ -1,10 +1,9 @@
 # Introduction
-Given a need to draw a rectangle of a given size there are two options
+Given a need to draw a rectangle of a given area based on a long lat
 
-# Option One
 1. Assume a given starting point. 
 2. Find the square root of the given area. 
-3. Use the 'll' function shown below to determine the long/lats of the containing box
+3. Use the 'llFromDistance' function shown below to determine the long/lats of the containing box
 
 ```
 let llFromDistance = function(latitude, longitude, distance, bearing) {
