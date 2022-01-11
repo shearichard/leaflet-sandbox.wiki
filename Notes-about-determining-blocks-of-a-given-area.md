@@ -1,0 +1,1 @@
+These are Notes about determining blocks of a given area
